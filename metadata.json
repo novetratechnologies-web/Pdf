@@ -1,0 +1,6 @@
+{
+  "name": "PDF Pro",
+  "description": "All-in-one PDF reader, editor, merger, OCR scanner, digital signature tool, cloud sync, and real-time document collaboration workspace.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
